@@ -61,5 +61,12 @@ def serve_web(filename):
     return send_from_directory('web', filename)
 
 if __name__ == "__main__":
-    # FlaskUI will handle opening the window and shutting down the server when closed
-    FlaskUI(app=app, server="flask", width=1200, height=800).run()
+    run_mode = os.environ.get("RUN_MODE", "local")
+
+    if run_mode == "server":
+        # Cloud Run / production server mode — no desktop window
+        port = int(os.environ.get("PORT", 8080))
+        app.run(host="0.0.0.0", port=port)
+    else:
+        # Local desktop mode — opens a native window
+        FlaskUI(app=app, server="flask", width=1200, height=800).run()

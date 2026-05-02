@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Election Assistant</title>
+    <link rel="stylesheet" href="web/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon">🗳️</div>
+                <h2>VoterGuide</h2>
+            </div>
+            <nav>
+                <ul>
+                    <li class="nav-item active" data-section="home">
+                        <span class="icon">🏠</span> Home
+                    </li>
+                    <li class="nav-item" data-section="process">
+                        <span class="icon">🛤️</span> Process
+                    </li>
+                    <li class="nav-item" data-section="timeline">
+                        <span class="icon">📅</span> Timeline
+                    </li>
+                    <li class="nav-item" data-section="ask">
+                        <span class="icon">💬</span> Ask Assistant
+                    </li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <p>v1.0.0 | PC Edition</p>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="content-area">
+            <header>
+                <h1 id="section-title">Welcome Back, Citizen</h1>
+                <div class="user-profile">
+                    <span class="status-badge">Ready to Vote</span>
+                </div>
+            </header>
+
+            <section id="home-section" class="active-section">
+                <div class="hero-card">
+                    <h2>Your Voice Matters</h2>
+                    <p>Get ready for the upcoming elections. Explore the journey from registration to results.</p>
+                    <button class="cta-button" onclick="navigateTo('process')">Explore Process</button>
+                </div>
+                <div class="quick-stats">
+                    <div class="stat-card">
+                        <h3>Process</h3>
+                        <p>4 Key Phases</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Timeline</h3>
+                        <p>Interactive Map</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Assistant</h3>
+                        <p>AI-Powered Q&A</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="process-section" class="hidden-section">
+                <div class="process-grid" id="process-container">
+                    <!-- Dynamic content will be loaded here -->
+                </div>
+            </section>
+
+            <section id="timeline-section" class="hidden-section">
+                <div class="timeline-wrapper">
+                    <div class="timeline-line"></div>
+                    <div id="timeline-container">
+                        <!-- Dynamic content will be loaded here -->
+                    </div>
+                </div>
+            </section>
+
+            <section id="ask-section" class="hidden-section">
+                <div class="chat-container">
+                    <div id="chat-history" class="chat-history">
+                        <div class="chat-message bot-message">
+                            Hello! I'm your AI Election Guide Assistant. How can I help you today?
+                        </div>
+                    </div>
+                    <div class="chat-input-area">
+                        <input type="text" id="chat-input" placeholder="Ask a question about the voting process...">
+                        <button id="send-button">
+                            <span class="icon">🚀</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="faq-divider">
+                    <span>Quick Reference FAQs</span>
+                </div>
+                
+                <div class="faq-grid" id="faq-container">
+                    <!-- Dynamic content will be loaded here -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="web/main.js"></script>
+</body>
+</html>

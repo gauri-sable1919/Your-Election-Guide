@@ -1,0 +1,65 @@
+{
+  "phases": [
+    {
+      "id": "registration",
+      "title": "Registration",
+      "description": "The first step is to ensure you are registered to vote. Check your eligibility and register online or in person.",
+      "steps": [
+        "Check eligibility requirements",
+        "Gather necessary identification",
+        "Submit registration form",
+        "Receive voter ID card"
+      ]
+    },
+    {
+      "id": "research",
+      "title": "Research & Learning",
+      "description": "Understand the candidates, their platforms, and the issues on the ballot.",
+      "steps": [
+        "Review candidate biographies",
+        "Compare policy proposals",
+        "Identify polling locations",
+        "Mark your sample ballot"
+      ]
+    },
+    {
+      "id": "voting",
+      "title": "Voting Day",
+      "description": "Cast your vote! Know your rights and follow the procedures at your polling station.",
+      "steps": [
+        "Locate your polling station",
+        "Bring required ID",
+        "Follow ballot instructions",
+        "Submit your vote"
+      ]
+    },
+    {
+      "id": "results",
+      "title": "Post-Election",
+      "description": "The results are counted and verified. Stay informed about the outcome.",
+      "steps": [
+        "Monitor live results",
+        "Wait for official verification",
+        "Understand the impact of the outcome"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What documents do I need to register?",
+      "answer": "Typically, you need a valid government-issued ID, proof of residence, and social security number (or equivalent)."
+    },
+    {
+      "question": "Can I vote if I'm away on election day?",
+      "answer": "Yes, many jurisdictions offer absentee ballots or early voting options. Check your local laws."
+    },
+    {
+      "question": "How do I find my polling place?",
+      "answer": "You can find it on your local election commission's website or via our assistant's 'Locations' feature."
+    },
+    {
+      "question": "What should I do if my name isn't on the voter roll?",
+      "answer": "Ask for a provisional ballot. Election officials will verify your eligibility later."
+    }
+  ]
+}
